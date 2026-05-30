@@ -1,0 +1,38 @@
+<mat-card class="w-full max-w-md mx-auto">
+
+  <mat-card-header>
+    <mat-card-title>Configuración</mat-card-title>
+    <mat-card-subtitle>Edita tus datos</mat-card-subtitle>
+  </mat-card-header>
+
+  <mat-card-content class="flex flex-col gap-4 p-4">
+//combinacion de dato y input, actualizacion constante
+    <mat-form-field appearance="outline" class="w-full">
+      <mat-label>Nombre</mat-label>
+      <input matInput
+             [(ngModel)]="form.name"
+             [disabled]="!editable" />
+    </mat-form-field>
+//combinacion de dato y input, actualizacion constante
+    <mat-form-field appearance="outline" class="w-full">
+      <mat-label>Email</mat-label>
+      <input matInput type="email"
+             [(ngModel)]="form.email"
+             [disabled]="!editable" />
+    </mat-form-field>
+
+  </mat-card-content>
+
+  <mat-card-actions class="flex justify-end gap-2 p-4">
+    <button mat-stroked-button (click)="onCancel()">
+      Cancelar
+    </button>
+    //simples botones
+    <button mat-flat-button color="primary"
+            [disabled]="!editable"
+            (click)="onSave()">
+      Guardar
+    </button>
+  </mat-card-actions>
+
+</mat-card>

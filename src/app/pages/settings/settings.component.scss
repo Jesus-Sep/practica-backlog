@@ -1,0 +1,9 @@
+// Tailwind maneja el layout, aquí solo ajustes mínimos
+:host {
+  display: block;
+  padding: 1rem;
+}
+
+mat-card {
+  border-radius: 1rem !important;
+}
